@@ -19,7 +19,7 @@
     "@astrojs/check": "^0.9.12",
     "@tailwindcss/vite": "^4.3.5",
     "@types/canvas-confetti": "1.9.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
