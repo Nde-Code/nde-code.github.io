@@ -69,7 +69,7 @@ export const PORTFOLIO_DATA = {
       Shell: ' zsh',
       Terminal: ' Alacritty',
       WM: ' i3-gaps',
-      Editor: ' Neovim / VS Code',
+      Editor: ' Zed',
       CPU: ' Multi-core x86_64',
       Memory: ' Enough for experiments',
     },
@@ -113,7 +113,7 @@ export const PORTFOLIO_DATA = {
 
         { name: 'Wireshark', level: 75, experience: '4 yrs', tag: 'EXPERIENCED' },
         {
-          name: 'VS Code',
+          name: 'VS Code / Zed',
           level: 80,
           experience: '5 yrs',
           tag: 'EXPERIENCED',
