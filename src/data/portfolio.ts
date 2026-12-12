@@ -113,7 +113,7 @@ export const PORTFOLIO_DATA = {
 
         { name: 'Wireshark', level: 75, experience: '4 yrs', tag: 'EXPERIENCED' },
         {
-          name: 'VS Code / Zed',
+          name: 'VS Code / Zed (recently)',
           level: 80,
           experience: '5 yrs',
           tag: 'EXPERIENCED',
@@ -198,7 +198,7 @@ export const PORTFOLIO_DATA = {
         },
 
         {
-          name: 'TensorFlow',
+          name: 'TensorFlow / PyTorch',
           level: 30,
           experience: '< 1 yr',
           tag: 'LEARNING',
