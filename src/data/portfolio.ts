@@ -245,6 +245,36 @@ export const PORTFOLIO_DATA = {
 |B|i|o|A|t|t|e|n|d|
 +-+-+-+-+-+-+-+-+-+`,
     },
+    {
+      id: 'pcb-quality-control',
+      partner: '/',
+      partnerType: 'School project',
+      title: 'PCB Inspector - Automated Quality Control & Defect Detection [COMPLETED]',
+      role: 'AI & Computer Vision Engineer',
+      period: 'April 2026 - June 2026',
+      status: 'COMPLETED',
+      description:
+        'An end-to-end automated quality control pipeline for Printed Circuit Boards (PCBs), simulating a real-time industrial conveyor belt environment. The system combines multi-stage deep learning models to locate PCBs on video feeds, classify board variants (EfficientNet v2-S, ViT-B/16), detect surface anomalies using YOLOv8, and run unsupervised anomaly detection via PatchCore. Integrated into a Flask web dashboard with live Server-Sent Events (SSE) streaming, multi-frame confirmation filtering to prevent false positives, and automated reporting.',
+      contributions: [
+        'Lead Computer Vision Engineer for PCB localization and defect detection: trained and fine-tuned a YOLOv8s-seg instance segmentation model to isolate and crop boards from video frames, alongside a YOLOv8s object detection model to pinpoint manufacturing anomalies.',
+        'Conducted hyperparameter optimization (automated tuning, batch size, patience, and custom image sizing) to improve detection robustness against domain shift, lighting variations, and motion blur.',
+      ],
+      techStack: [
+        'Python',
+        'PyTorch',
+        'YOLOv8',
+        'Ultralytics',
+        'OpenCV',
+        'Flask',
+        'Computer Vision',
+        'Transfer Learning',
+      ],
+      link: '',
+      asciiLogo: `
++-+-+-+-+-+-+-+-+-+
+|P|C|B|-|V|i|s|i|o|
++-+-+-+-+-+-+-+-+-+`,
+    },
   ] as CollabItem[],
 
   commands: [
