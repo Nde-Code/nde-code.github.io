@@ -19,7 +19,7 @@ To launch the project this way:
 
 1. Open the repository in GitHub Codespaces.
 2. Wait for the environment to be created.
-3. Start the development server: `npm run dev`.
+3. Start the development server: `npm run astro:dev`.
 
 ### Local installation
 
@@ -47,23 +47,23 @@ Make sure you have the following tools installed on your machine:
    ```
 5. Start the local development server:
    ```bash
-   npm run dev
+   npm run astro:dev
    ```
 
 ### Available npm commands
 
 The project uses the following scripts defined in [`package.json`](package.json):
 
-| Command                  | Description                                       |
-| ------------------------ | ------------------------------------------------- |
-| `npm install`            | Installs all project dependencies.                |
-| `npm run dev`            | Starts the Astro development server.              |
-| `npm run build`          | Builds the production version of the site.        |
-| `npm run preview`        | Previews the production build locally.            |
-| `npm run astro`          | Opens the Astro CLI.                              |
-| `npm run format`         | Formats the project with Prettier.                |
-| `npm run prettier-check` | Checks formatting without writing changes.        |
-| `npm run astro-check`    | Validates the Astro and TypeScript project setup. |
+| Command                 | Description                                       |
+| ----------------------- | ------------------------------------------------- |
+| `npm install`           | Installs all project dependencies.                |
+| `npm run astro:dev`     | Starts the Astro development server.              |
+| `npm run astro:build`   | Builds the production version of the site.        |
+| `npm run astro:preview` | Previews the production build locally.            |
+| `npm run astro:check`   | Validates the Astro and TypeScript project setup. |
+| `npm run astro:cli`     | Opens the Astro CLI.                              |
+| `npm run fmt`           | Formats the project with Prettier.                |
+| `npm run fmt:check`     | Checks formatting without writing changes.        |
 
 ## License
 

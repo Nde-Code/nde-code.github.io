@@ -35,7 +35,7 @@ jobs:
         run: npm ci
 
       - name: Build Astro site
-        run: npm run build
+        run: npm run astro:build
 
       - name: Upload build artifact
         uses: actions/upload-pages-artifact@v5

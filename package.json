@@ -3,13 +3,13 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro",
-    "format": "prettier . --write",
-    "prettier-check": "prettier . --check",
-    "astro-check": "astro check"
+    "astro:dev": "astro dev",
+    "astro:build": "astro build",
+    "astro:preview": "astro preview",
+    "astro:check": "astro check",
+    "astro:cli": "astro",
+    "fmt": "prettier . --write",
+    "fmt:check": "prettier . --check"
   },
   "dependencies": {
     "astro": "^7.4.13",
