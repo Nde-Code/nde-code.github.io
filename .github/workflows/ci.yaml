@@ -14,6 +14,7 @@ permissions:
 
 jobs:
   format-check:
+    name: Format check (Prettier)
     runs-on: ubuntu-latest
 
     steps:
@@ -32,7 +33,8 @@ jobs:
       - name: Check formatting with Prettier
         run: npm run fmt:check
 
-  type-check:
+  typecheck:
+    name: Type check (Astro)
     runs-on: ubuntu-latest
 
     steps:
@@ -52,6 +54,7 @@ jobs:
         run: npm run astro:check
 
   build:
+    name: Build Astro site
     runs-on: ubuntu-latest
 
     steps:
