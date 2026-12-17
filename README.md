@@ -25,10 +25,10 @@ To launch the project this way:
 
 Make sure you have the following tools installed on your machine:
 
-| Tool                                              | Description                                                                |
-| ------------------------------------------------- | -------------------------------------------------------------------------- |
-| **[Node.js](https://nodejs.org/)** (v18 or newer) | The V8-based runtime environment, widely used in the JavaScript ecosystem. |
-| **[npm](https://www.npmjs.com/)**                 | Node Package Manager, generally included with the Node.js runtime.         |
+| Tool                                                   | Description                                                        |
+| ------------------------------------------------------ | ------------------------------------------------------------------ |
+| **[Node.js](https://nodejs.org/)** (v22.23.4 or newer) | Required by the Astro version used in this project.                |
+| **[npm](https://www.npmjs.com/)**                      | Node Package Manager, generally included with the Node.js runtime. |
 
 **Project setup:**
 
