@@ -7,7 +7,7 @@ updates:
       interval: 'weekly'
       time: '01:25'
     ignore:
-      - dependency-name: "typescript"
+      - dependency-name: 'typescript'
     open-pull-requests-limit: 5
     groups:
       npm-dependencies-group:
