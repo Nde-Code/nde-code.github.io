@@ -1,0 +1,10 @@
+node_modules/
+.astro/
+dist/
+build/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+CODE_OF_CONDUCT.md

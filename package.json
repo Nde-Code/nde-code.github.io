@@ -1,0 +1,29 @@
+{
+  "name": "tuiportfolio",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "astro:dev": "astro dev",
+    "astro:build": "astro build",
+    "astro:preview": "astro preview",
+    "astro:check": "astro check",
+    "astro:cli": "astro",
+    "fmt": "prettier . --write",
+    "fmt:check": "prettier . --check"
+  },
+  "dependencies": {
+    "astro": "^7.5.3",
+    "canvas-confetti": "1.9.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/canvas-confetti": "1.9.0",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3"
+  }
+}
